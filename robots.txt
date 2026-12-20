@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beyond-echo.onrender.com/sitemap.xml
